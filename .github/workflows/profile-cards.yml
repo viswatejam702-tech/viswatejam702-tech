@@ -1,0 +1,51 @@
+name: Update Profile Cards
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+
+permissions:
+  contents: write
+
+jobs:
+  build-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install pinned dependencies
+        run: npm ci
+
+      - name: Fetch GitHub contribution & repository data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node profile/fetch.mjs
+
+      - name: Render light & dark SVG cards + README
+        run: node profile/render.mjs
+
+      - name: Commit & push only if cards or README changed
+        run: |
+          if [ -n "$(git status --porcelain profile/cards README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add profile/cards README.md
+            git commit -m "chore(profile): refresh animated SVG cards"
+            git push
+          else
+            echo "No changes in profile/cards or README.md."
+          fi

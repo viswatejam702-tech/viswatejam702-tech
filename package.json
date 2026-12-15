@@ -1,0 +1,22 @@
+{
+  "name": "viswatejam702-tech-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated SVG pixel-square GitHub profile README cards for @viswatejam702-tech",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "preview": "node profile/preview.mjs",
+    "verify": "node profile/verify.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

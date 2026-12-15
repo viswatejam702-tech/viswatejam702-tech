@@ -1,0 +1,141 @@
+{
+  "username": "viswatejam702-tech",
+  "name": "VISWA",
+  "role": "Applied AI Engineer & Solo Founder building autonomous multi-agent systems (Vishvion)",
+  "location": "Andhra Pradesh, India",
+  "about": [
+    {
+      "message": "Building Vishvion — autonomous multi-agent & voice AI platform",
+      "date": "today",
+      "ref": "HEAD -> main"
+    },
+    {
+      "message": "Implementing Post-Training RLVR (GRPO, Dr. GRPO, DAPO) in PyTorch",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped VTR's Agentic Company & upgraded vtr369-portfolio",
+      "date": "last month"
+    },
+    {
+      "message": "Started deep-diving into Python, ML/DL & frontier AI research",
+      "date": "2026"
+    }
+  ],
+  "stack": [
+    "Python",
+    "PyTorch",
+    "TypeScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Scikit-learn",
+    "Keras",
+    "Streamlit",
+    "Framer Motion",
+    "Firebase",
+    "Git",
+    "GitHub Actions",
+    "Docker",
+    "Hugging Face",
+    "OpenAI"
+  ],
+  "projects": [
+    {
+      "name": "vtr369-portfolio",
+      "url": "https://github.com/viswatejam702-tech/vtr369-portfolio",
+      "description": "Interactive developer portfolio with Framer Motion animations and autopilot navigation.",
+      "language": "TypeScript",
+      "tags": ["react", "framer-motion", "portfolio"]
+    },
+    {
+      "name": "Weather-Prediction-with-ML-and-Dl",
+      "url": "https://github.com/viswatejam702-tech/Weather-Prediction-with-ML-and-Dl",
+      "description": "End-to-end weather forecasting pipeline comparing classical ML and deep learning models.",
+      "language": "Python",
+      "tags": ["ml", "deep-learning", "forecasting"]
+    },
+    {
+      "name": "game-of-dl-in-ships",
+      "url": "https://github.com/viswatejam702-tech/game-of-dl-in-ships",
+      "description": "Computer vision ship classification and detection built with PyTorch.",
+      "language": "Python",
+      "tags": ["pytorch", "computer-vision", "dl"]
+    },
+    {
+      "name": "train-and-test-motion",
+      "url": "https://github.com/viswatejam702-tech/train-and-test-motion",
+      "description": "Motion tracking and deep learning training/evaluation pipeline.",
+      "language": "Python",
+      "tags": ["python", "deep-learning", "cv"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/vtr_.369",
+      "handle": "@vtr_.369"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/viswatejam702-tech",
+      "handle": "@viswatejam702-tech"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "[PASTE YOUR LINKEDIN URL]",
+      "handle": "Connect on LinkedIn"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:[PASTE YOUR EMAIL]",
+      "handle": "Send Email"
+    }
+  ],
+  "animation": {
+    "durationSeconds": 12
+  },
+  "themes": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portraitShades": ["#4A0407", "#6E080C", "#9A0B10", "#C41016", "#E1141A", "#F08A80", "#F7C6BF"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portraitShades": ["#3D090C", "#5A0D12", "#7C1016", "#9A1218", "#C8141A", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "sampleData": {
+    "isSample": true,
+    "stats": {
+      "commits": 642,
+      "prs": 48,
+      "issues": 29,
+      "stars": 134,
+      "repos": 24,
+      "followers": 68
+    },
+    "languages": [
+      { "name": "Python", "percent": 44 },
+      { "name": "TypeScript", "percent": 29 },
+      { "name": "JavaScript", "percent": 17 },
+      { "name": "Shell / YAML", "percent": 6 },
+      { "name": "Other", "percent": 4 }
+    ],
+    "streak": {
+      "totalContributions": 814,
+      "currentStreak": 19,
+      "currentRange": "Nov 27 – Dec 15",
+      "longestStreak": 42,
+      "longestRange": "Aug 14 – Sep 24"
+    }
+  }
+}
