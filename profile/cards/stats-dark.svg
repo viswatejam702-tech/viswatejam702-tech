@@ -55,8 +55,7 @@ text, tspan {
 }
 </style>
 <rect x="1" y="1" width="628" height="338" rx="12" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
-<rect x="28" y="27" width="8" height="8" rx="1.5" fill="#E1141A"/><text x="43" y="36" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#A98F8B">GITHUB STATS (LOG SCALE)</text>
-<g><rect x="516" y="24" width="88" height="19" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/><rect x="522" y="31" width="5" height="5" rx="1" fill="#9A1218"/><text x="531" y="37" font-size="9.5" font-weight="700" fill="#A98F8B">Sample data</text></g>
+<rect x="28" y="27" width="8" height="8" rx="1.5" fill="#E1141A"/><text x="43" y="36" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#A98F8B">GITHUB STATS (LOG SCALE)</text><text x="602" y="36" text-anchor="end" font-size="11" font-weight="400" fill="#A98F8B">@viswatejam702-tech</text>
 <line x1="42" y1="280" x2="588" y2="280" stroke="#2E1A1C" stroke-width="1.5"/>
 <rect x="73" y="260.5" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
 <rect x="73" y="243.0" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
@@ -74,12 +73,10 @@ text, tspan {
 <rect class="blkDrop" style="animation-delay:0.23s" x="73" y="225.5" width="46" height="14" rx="2.5" fill="#5A0D12"/>
 <rect class="blkDrop" style="animation-delay:0.29s" x="73" y="208.0" width="46" height="14" rx="2.5" fill="#9A1218"/>
 <rect class="blkDrop" style="animation-delay:0.34s" x="73" y="190.5" width="46" height="14" rx="2.5" fill="#9A1218"/>
-<rect class="blkDrop" style="animation-delay:0.40s" x="73" y="173.0" width="46" height="14" rx="2.5" fill="#9A1218"/>
+<rect class="blkDrop" style="animation-delay:0.40s" x="73" y="173.0" width="46" height="14" rx="2.5" fill="#E1141A"/>
 <rect class="blkDrop" style="animation-delay:0.45s" x="73" y="155.5" width="46" height="14" rx="2.5" fill="#E1141A"/>
-<rect class="blkDrop" style="animation-delay:0.51s" x="73" y="138.0" width="46" height="14" rx="2.5" fill="#E1141A"/>
-<rect class="blkDrop" style="animation-delay:0.56s" x="73" y="120.5" width="46" height="14" rx="2.5" fill="#E1141A"/>
-<rect class="blkDrop" style="animation-delay:0.61s" x="73" y="103.0" width="46" height="14" rx="2.5" fill="#FF5A5E"/>
-<text class="fadeIn" style="animation-delay:0.73s" x="96" y="93.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">642</text>
+<rect class="blkDrop" style="animation-delay:0.51s" x="73" y="138.0" width="46" height="14" rx="2.5" fill="#FF5A5E"/>
+<text class="fadeIn" style="animation-delay:0.62s" x="96" y="128.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">124</text>
 <text x="96" y="302" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">Commits</text>
 <rect x="181" y="260.5" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
 <rect x="181" y="243.0" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
@@ -93,12 +90,8 @@ text, tspan {
 <rect x="181" y="103.0" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
 <rect x="181" y="85.5" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
 <rect class="blkDrop" style="animation-delay:0.26s" x="181" y="260.5" width="46" height="14" rx="2.5" fill="#5A0D12"/>
-<rect class="blkDrop" style="animation-delay:0.32s" x="181" y="243.0" width="46" height="14" rx="2.5" fill="#5A0D12"/>
-<rect class="blkDrop" style="animation-delay:0.37s" x="181" y="225.5" width="46" height="14" rx="2.5" fill="#9A1218"/>
-<rect class="blkDrop" style="animation-delay:0.43s" x="181" y="208.0" width="46" height="14" rx="2.5" fill="#9A1218"/>
-<rect class="blkDrop" style="animation-delay:0.48s" x="181" y="190.5" width="46" height="14" rx="2.5" fill="#E1141A"/>
-<rect class="blkDrop" style="animation-delay:0.54s" x="181" y="173.0" width="46" height="14" rx="2.5" fill="#FF5A5E"/>
-<text class="fadeIn" style="animation-delay:0.65s" x="204" y="163.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">48</text>
+<rect class="blkDrop" style="animation-delay:0.32s" x="181" y="243.0" width="46" height="14" rx="2.5" fill="#FF5A5E"/>
+<text class="fadeIn" style="animation-delay:0.43s" x="204" y="233.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">3</text>
 <text x="204" y="302" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">PRs</text>
 <rect x="289" y="260.5" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
 <rect x="289" y="243.0" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
@@ -112,11 +105,8 @@ text, tspan {
 <rect x="289" y="103.0" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
 <rect x="289" y="85.5" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
 <rect class="blkDrop" style="animation-delay:0.40s" x="289" y="260.5" width="46" height="14" rx="2.5" fill="#5A0D12"/>
-<rect class="blkDrop" style="animation-delay:0.46s" x="289" y="243.0" width="46" height="14" rx="2.5" fill="#5A0D12"/>
-<rect class="blkDrop" style="animation-delay:0.51s" x="289" y="225.5" width="46" height="14" rx="2.5" fill="#9A1218"/>
-<rect class="blkDrop" style="animation-delay:0.57s" x="289" y="208.0" width="46" height="14" rx="2.5" fill="#E1141A"/>
-<rect class="blkDrop" style="animation-delay:0.62s" x="289" y="190.5" width="46" height="14" rx="2.5" fill="#FF5A5E"/>
-<text class="fadeIn" style="animation-delay:0.74s" x="312" y="180.5" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">29</text>
+<rect class="blkDrop" style="animation-delay:0.46s" x="289" y="243.0" width="46" height="14" rx="2.5" fill="#FF5A5E"/>
+<text class="fadeIn" style="animation-delay:0.57s" x="312" y="233.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">2</text>
 <text x="312" y="302" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">Issues</text>
 <rect x="397" y="260.5" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
 <rect x="397" y="243.0" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
@@ -131,13 +121,10 @@ text, tspan {
 <rect x="397" y="85.5" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
 <rect class="blkDrop" style="animation-delay:0.54s" x="397" y="260.5" width="46" height="14" rx="2.5" fill="#5A0D12"/>
 <rect class="blkDrop" style="animation-delay:0.60s" x="397" y="243.0" width="46" height="14" rx="2.5" fill="#5A0D12"/>
-<rect class="blkDrop" style="animation-delay:0.65s" x="397" y="225.5" width="46" height="14" rx="2.5" fill="#5A0D12"/>
-<rect class="blkDrop" style="animation-delay:0.71s" x="397" y="208.0" width="46" height="14" rx="2.5" fill="#9A1218"/>
-<rect class="blkDrop" style="animation-delay:0.76s" x="397" y="190.5" width="46" height="14" rx="2.5" fill="#9A1218"/>
-<rect class="blkDrop" style="animation-delay:0.82s" x="397" y="173.0" width="46" height="14" rx="2.5" fill="#E1141A"/>
-<rect class="blkDrop" style="animation-delay:0.87s" x="397" y="155.5" width="46" height="14" rx="2.5" fill="#E1141A"/>
-<rect class="blkDrop" style="animation-delay:0.93s" x="397" y="138.0" width="46" height="14" rx="2.5" fill="#FF5A5E"/>
-<text class="fadeIn" style="animation-delay:1.04s" x="420" y="128.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">134</text>
+<rect class="blkDrop" style="animation-delay:0.65s" x="397" y="225.5" width="46" height="14" rx="2.5" fill="#9A1218"/>
+<rect class="blkDrop" style="animation-delay:0.71s" x="397" y="208.0" width="46" height="14" rx="2.5" fill="#E1141A"/>
+<rect class="blkDrop" style="animation-delay:0.76s" x="397" y="190.5" width="46" height="14" rx="2.5" fill="#FF5A5E"/>
+<text class="fadeIn" style="animation-delay:0.88s" x="420" y="180.5" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">31</text>
 <text x="420" y="302" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">Stars</text>
 <rect x="505" y="260.5" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
 <rect x="505" y="243.0" width="46" height="14" rx="2.5" fill="#24100F" opacity="0.48"/>
@@ -153,8 +140,9 @@ text, tspan {
 <rect class="blkDrop" style="animation-delay:0.68s" x="505" y="260.5" width="46" height="14" rx="2.5" fill="#5A0D12"/>
 <rect class="blkDrop" style="animation-delay:0.74s" x="505" y="243.0" width="46" height="14" rx="2.5" fill="#5A0D12"/>
 <rect class="blkDrop" style="animation-delay:0.79s" x="505" y="225.5" width="46" height="14" rx="2.5" fill="#9A1218"/>
-<rect class="blkDrop" style="animation-delay:0.85s" x="505" y="208.0" width="46" height="14" rx="2.5" fill="#E1141A"/>
-<rect class="blkDrop" style="animation-delay:0.90s" x="505" y="190.5" width="46" height="14" rx="2.5" fill="#FF5A5E"/>
-<text class="fadeIn" style="animation-delay:1.02s" x="528" y="180.5" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">24</text>
+<rect class="blkDrop" style="animation-delay:0.85s" x="505" y="208.0" width="46" height="14" rx="2.5" fill="#9A1218"/>
+<rect class="blkDrop" style="animation-delay:0.90s" x="505" y="190.5" width="46" height="14" rx="2.5" fill="#E1141A"/>
+<rect class="blkDrop" style="animation-delay:0.96s" x="505" y="173.0" width="46" height="14" rx="2.5" fill="#FF5A5E"/>
+<text class="fadeIn" style="animation-delay:1.07s" x="528" y="163.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">36</text>
 <text x="528" y="302" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">Repos</text>
 </svg>
