@@ -489,6 +489,7 @@ text, tspan {
 <rect x="836.0" y="159.0" width="12" height="12" rx="2.2" fill="#F1E2DD" opacity="0.42"/>
 <rect x="836.0" y="174.0" width="12" height="12" rx="2.2" fill="#F1E2DD" opacity="0.42"/>
 <rect x="836.0" y="189.0" width="12" height="12" rx="2.2" fill="#F1E2DD" opacity="0.42"/>
+<rect x="836.0" y="204.0" width="12" height="12" rx="2.2" fill="#F1E2DD" opacity="0.42"/>
 <rect class="streakDay" style="animation-delay:1.15s" x="401.0" y="189.0" width="12" height="12" rx="2.2" fill="#9A0B10" stroke="#1E0B0C" stroke-width="1"/>
 <rect class="streakDay" style="animation-delay:1.18s" x="401.0" y="204.0" width="12" height="12" rx="2.2" fill="#9A0B10" stroke="#1E0B0C" stroke-width="1"/>
 <rect class="streakDay" style="animation-delay:1.21s" x="416.0" y="114.0" width="12" height="12" rx="2.2" fill="#9A0B10" stroke="#1E0B0C" stroke-width="1"/>
